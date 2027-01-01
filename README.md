@@ -15,7 +15,8 @@
 | Phase 1 | 项目 Proposal | [proposal/Team14_Proposal.pdf](proposal/Team14_Proposal.pdf) |
 | Phase 2 | 中期报告 | [midterm/Team14_Milestone.pdf](midterm/Team14_Milestone.pdf) |
 | Phase 2 | 中期汇报 Slides | [midterm/Team14_Milestone_Slides.pdf](midterm/Team14_Milestone_Slides.pdf) |
-| 最终 | 最终报告（初稿） | [final/Team14_Final_Report.pdf](final/Team14_Final_Report.pdf) |
+| 最终 | 最终报告（修订稿） | [final/Team14_Final_Report.pdf](final/Team14_Final_Report.pdf) |
+| 最终 | 最终答辩 Slides | [final/Team14_Final_Slides.pdf](final/Team14_Final_Slides.pdf) |
 | 最终 | 个人贡献声明 | [contributions/Team14_Contributions.pdf](contributions/Team14_Contributions.pdf) |
 
-最终报告目前为初稿，将在 2027 年 1 月最终提交前更新。
+全部材料已定稿：Proposal、中期报告与 Slides、最终报告（2027-01-01 版，正文 8 页、60 条参考文献）、最终答辩 Slides 与个人贡献声明。
